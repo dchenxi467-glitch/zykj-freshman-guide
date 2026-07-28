@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="中原科技学院新生入学指南首页：报到倒计时、一分钟看懂报到前/报到当天/开学第一周流程，以及官网、教务系统等常用入口。学长自制，仅供参考。">
+  <title>一分钟指南 · 中原科技学院新生入学指南</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- AI 学长助手样式（悬浮球+聊天面板） -->
+  <link rel="stylesheet" href="assets/css/assistant.css">
+  <style>
+    /* ==== 本页专属微调（符合站点材质感规范，仅几个小类） ==== */
+    /* 快捷入口按钮行：横向排布、可换行、留呼吸间距 */
+    .quick-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    /* 快捷入口卡内的小字备注 */
+    .quick-note {
+      margin-top: 0.9rem;
+      font-size: 0.82rem;
+      color: var(--text-faint);
+    }
+    /* 官方入口宽卡内的小标题：全局 reset 去掉了默认 margin，这里补上间距 */
+    .quick-title { margin-bottom: 0.6rem; }
+    /* 便当盒大卡（跨 2 列 2 行）：内容纵向居中，避免高卡内容全挤在顶部；
+       移动端便当盒退化单列后本样式无副作用 */
+    .bento-feature {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body data-page="home">
+
+<!-- 顶部导航栏：原样粘贴到每个页面 <body> 开头。html 标签请写 <html lang="zh-CN" data-theme="dark">，body 请设 data-page（home/about/landmarks/guide） -->
+<header class="nav-glass">
+  <div class="nav-inner container">
+    <a class="nav-brand" href="index.html">
+      <span class="nav-logo">🎓</span>
+      <span>中原科技学院<em>·新生入学指南</em></span>
+    </a>
+    <nav id="navMenu" class="nav-links" aria-label="站点导航">
+      <a href="index.html" data-page="home">一分钟指南</a>
+      <a href="about.html" data-page="about">认识中原科技</a>
+      <a href="landmarks.html" data-page="landmarks">校园地标</a>
+      <a href="guide.html" data-page="guide">新生导航</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" type="button" aria-label="切换主题" title="切换主题">🌙</button>
+      <button id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ==================== 板块一：Hero 欢迎区 ==================== -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-badge">🎉 2026 级新生 · 欢迎报到</span>
+      <h1>欢迎来到<span class="gradient-text">中原科技学院</span></h1>
+      <p>学长学姐帮你把入学第一步整理成了这一页——<strong>一分钟看懂入学第一步</strong>，少走弯路，安心报到。有问题，右下角问 AI 学长。</p>
+    </div>
+  </section>
+
+  <!-- ==================== 板块二：报到倒计时 ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="glass-card reveal">
+        <h2 class="section-title">距离报到还有</h2>
+        <!-- 倒计时数字由 main.js 按 REPORT_DATE 每秒刷新（data-cd 挂钩） -->
+        <div class="countdown">
+          <div class="cd-box">
+            <span class="cd-num" data-cd="d">--</span>
+            <span class="cd-label">天</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" data-cd="h">--</span>
+            <span class="cd-label">时</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" data-cd="m">--</span>
+            <span class="cd-label">分</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" data-cd="s">--</span>
+            <span class="cd-label">秒</span>
+          </div>
+        </div>
+        <!-- 报到日期说明：2026 级普通本专科日期官方尚未公布，上方为参考估算值；
+             官方公布后请修改 assets/js/main.js 顶部的 REPORT_DATE 常量 -->
+        <p id="cdNote">2026 级普通本专科报到日期暂未公布，以上为参考估算（往年多在 9 月上旬，2025 级为 9 月 6–7 日）；专升本同学为 8 月 29–30 日到许昌校区报到。<strong>具体报到日期以录取通知书为准。</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 板块三：一分钟了解入学流程（三阶段时间轴） ==================== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">一分钟了解入学流程</h2>
+      <div class="timeline">
+
+        <!-- 阶段 1：报到前 -->
+        <div class="timeline-stage reveal">
+          <h3>📦 报到前</h3>
+          <div class="timeline-item">
+            <strong>研读录取通知书和官方入学须知</strong>：2026 级专升本入学须知已于 7 月 26 日在招生信息网（zs.zykj.edu.cn 入学指南栏目）发布，本专科版参考往年约 8 月初发布，报到安排以其为准。
+          </div>
+          <div class="timeline-item">
+            <strong>备齐证件与照片</strong>：录取通知书、准考证、身份证原件及复印件，近期免冠彩色照片 <strong>16 张</strong>（一寸、二寸各 8 张）。
+          </div>
+          <div class="timeline-item">
+            <strong>办理档案和党团组织关系</strong>：高中（或专科）档案保持密封<strong>切勿拆封</strong>；省外党员介绍信抬头写“中共中原科技学院委员会组织部”，团员通过“智慧团建”系统转接。
+          </div>
+          <div class="timeline-item">
+            <strong>线上缴费并网上自选宿舍</strong>：参考 2025 级：8 月 25 日前登录校园统一缴费平台 zf.zykj.edu.cn（用户名学号、初始密码身份证后 6 位）缴清费用，之后在智慧迎新系统<strong>自选宿舍床位</strong>。
+          </div>
+          <div class="timeline-item">
+            <strong>家庭困难学生办贷款、备绿色通道</strong>：入学前在生源地办理助学贷款（每学年最高 2 万元），带好受理证明；暂时凑不齐学费可走“绿色通道”<strong>先入学后缴费</strong>。
+          </div>
+          <div class="timeline-item">
+            <strong>兵役登记与户口、行李准备</strong>：适龄男生按国家规定在全国征兵网完成兵役登记【学校具体要求待核实】；河南籍新生不再办理户口迁移；行李可在开学前一周内邮寄到校（许昌市永昌东路 266 号，461100）。
+          </div>
+        </div>
+
+        <!-- 阶段 2：报到当天 -->
+        <div class="timeline-stage reveal">
+          <h3>🚩 报到当天</h3>
+          <div class="timeline-item">
+            <strong>到站接站</strong>：报到期间许昌高铁东站设迎新点并安排大巴接送；也可乘 Z1 路公交到“中原科技学院”站，或 71/72 路到市职教园区站；凭录取通知书可享<strong>一次半价火车票</strong>。
+          </div>
+          <div class="timeline-item">
+            <strong>新生接待处办理报到</strong>：凭录取通知书到许昌校区新生接待处报到，上交通知书、准考证、照片、档案、党团组织关系介绍信等材料。
+          </div>
+          <div class="timeline-item">
+            <strong>核验缴费或现场缴费</strong>：已线上缴费的直接核验；未缴费的持银联卡在报到现场缴纳（<strong>不建议携带大量现金</strong>）。
+          </div>
+          <div class="timeline-item">
+            <strong>办理入住领钥匙</strong>：按网上自选的宿舍床位办理住宿手续、领取钥匙入住；床铺规格<strong>长 2 米宽 0.9 米</strong>，床品可自带或在校内购买。
+          </div>
+          <div class="timeline-item">
+            <strong>领取校园卡等物品</strong>：报到流程中领取校园卡等入学物品（据 2026 级专升本须知）。
+          </div>
+          <div class="timeline-item">
+            <strong>报到后安顿与集合</strong>：添加辅导员和班级联系方式、参加首次班会；注意入校后<strong>禁止携带或购买电动车、禁用大功率电器</strong>。
+          </div>
+        </div>
+
+        <!-- 阶段 3：开学第一周 -->
+        <div class="timeline-stage reveal">
+          <h3>🌱 开学第一周</h3>
+          <div class="timeline-item">
+            <strong>入学资格复查与体检</strong>：入学后学校在 3 个月内按国家规定复查入学资格（含身心健康状况），复查合格者办理学籍注册；具体体检时间以学校通知为准。
+          </div>
+          <div class="timeline-item">
+            <strong>入学教育</strong>：参加校规校纪、安全防诈、专业认知等新生入学教育（具体安排以各学院通知为准）。
+          </div>
+          <div class="timeline-item">
+            <strong>军训动员及军训</strong>：参考 2025 级：9 月 10 日前后举行军训动员大会，军训约 <strong>21 天</strong>，含队列、军体拳、内务评比等，结束时举行开学典礼暨军训表彰大会。
+          </div>
+          <div class="timeline-item">
+            <strong>办理医保等手续</strong>：城乡居民医保按自然年度参保缴费（每年 10 月前后统一征收），按学校财务处通知办理。
+          </div>
+          <div class="timeline-item">
+            <strong>领教材、熟悉教务系统</strong>：预交教材费后按班级领取教材，熟悉课表和教学平台；选课安排以教务处通知为准【待核实】。
+          </div>
+          <div class="timeline-item">
+            <strong>社团招新</strong>：参考往年，各社团约在 10 月中旬于书院集中纳新，可先逛逛再选 1–2 个感兴趣的加入。
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 板块四：探索与直达（便当盒网格：入口卡 + 新增小卡 + 官方入口宽卡） ====================
+       布局说明：桌面 4 列——第一行 大卡(2列2行)+地标+导航，第二行 大卡续+校园导航+问AI，第三行 官方入口跨满；
+       768px 以下自动退化单列，无需额外处理 -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">探索与直达</h2>
+      <div class="bento-grid">
+
+        <!-- 大卡：认识学校（跨 2 列 2 行） -->
+        <a class="entry-card bento-2x bento-tall bento-feature reveal" href="about.html">
+          <span>🏫</span>
+          <h3>认识中原科技</h3>
+          <p>学校历史、许昌与郑州两校区概况、院系专业与数字亮点，一页看懂你的新学校。</p>
+          <p>还有校园生活图鉴和新生 FAQ，报到前先找到点熟悉感。</p>
+        </a>
+
+        <a class="entry-card reveal" href="landmarks.html">
+          <span>📍</span>
+          <h3>校园地标</h3>
+          <p>图书馆、食堂、书院宿舍……提前云逛一遍校园。</p>
+        </a>
+
+        <a class="entry-card reveal" href="guide.html">
+          <span>🧭</span>
+          <h3>新生导航</h3>
+          <p>常用网址、报到清单、实用信息，一站帮你备齐。</p>
+        </a>
+
+        <!-- 新增小卡：校园导航（指向地标页的三维/全景导航区块） -->
+        <a class="entry-card reveal" href="landmarks.html#nav3d">
+          <span>🗺️</span>
+          <h3>校园导航</h3>
+          <p>三维/全景逛校园，报到前先认认路。</p>
+        </a>
+
+        <!-- 新增小卡：问 AI 学长（data-open-assistant 打开聊天面板，assistant.js 会拦截默认跳转） -->
+        <a class="entry-card reveal" href="#" data-open-assistant>
+          <span>✨</span>
+          <h3>问 AI 学长</h3>
+          <p>绩点综测、校园生活，随口问。</p>
+        </a>
+
+        <!-- 宽卡：官方入口直达（跨满整行，保留官网 + 教务系统两个按钮） -->
+        <div class="glass-card bento-wide reveal">
+          <h3 class="quick-title">🔗 官方入口直达</h3>
+          <p>查学校新闻通知上<strong>官网</strong>，选课查成绩去<strong>教务系统</strong>，先把这两个网址收藏好。</p>
+          <div class="quick-actions">
+            <a class="btn btn-primary" href="https://www.zykj.edu.cn/" target="_blank" rel="noopener">🌐 学校官网</a>
+            <a class="btn btn-primary" href="https://jw.zykj.edu.cn/" target="_blank" rel="noopener">📚 教务系统</a>
+          </div>
+          <p class="quick-note">教务系统登录入口浏览器可用性【待核实】，若打不开可从教务处官网 jwc.zykj.edu.cn 的“教务系统”链接进入。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 页脚：原样粘贴到每个页面 </body> 前、main.js 之前 -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer-brand">中原科技学院·新生入学指南</p>
+    <p>由在校学长制作 · 2026</p>
+    <p class="footer-disclaimer">免责声明：本站为学生自制非官方网站，所有信息仅供参考，请以学校官方通知为准。</p>
+    <p class="footer-icp">备案号占位：豫ICP备XXXXXXXX号-X</p>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+<!-- AI 学长助手：自动注入悬浮球与聊天面板，页面无需其他标记 -->
+<script src="assets/js/assistant.js" defer></script>
+</body>
+</html>

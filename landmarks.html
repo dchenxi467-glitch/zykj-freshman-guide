@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="中原科技学院校园重要地标一览：图书馆、教学楼、宿舍、食堂、体育场、校门与一站式办事大厅，支持按学习、生活、办事筛选，附新生贴士。">
+  <title>校园地标 · 中原科技学院新生入学指南</title>
+  <!-- 共享设计系统样式表（毛玻璃 + 双主题） -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- AI 学长助手样式（悬浮球 + 聊天面板） -->
+  <link rel="stylesheet" href="assets/css/assistant.css">
+  <!-- 本页微调：校园导航区块与图片卡片美化 -->
+  <style>
+    #nav3d .nav3d-note {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: .85rem;
+      color: var(--text-dim);
+    }
+    /* 地标图片增强样式 */
+    .lm-card img, .glass-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease;
+      display: block;
+    }
+    .lm-card img:hover {
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body data-page="landmarks">
+
+<!-- 顶部导航栏 -->
+<header class="nav-glass">
+  <div class="nav-inner container">
+    <a class="nav-brand" href="index.html">
+      <span class="nav-logo">🎓</span>
+      <span>中原科技学院<em>·新生入学指南</em></span>
+    </a>
+    <nav id="navMenu" class="nav-links" aria-label="站点导航">
+      <a href="index.html" data-page="home">一分钟指南</a>
+      <a href="about.html" data-page="about">认识中原科技</a>
+      <a href="landmarks.html" data-page="landmarks">校园地标</a>
+      <a href="guide.html" data-page="guide">新生导航</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" type="button" aria-label="切换主题" title="切换主题">🌙</button>
+      <button id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ 板块一：页头 Hero（小型） ============ -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-badge">📍 学长带你逛校园</span>
+      <h1>校园<span class="gradient-text">重要地标</span></h1>
+      <p>第一次来学校容易迷路？别慌。下面这些地方，开学头两周你几乎都会用到。<strong>点下方按钮可按用途筛选</strong>：想自习看「学习」，找吃住看「生活」，办手续看「办事」。</p>
+    </div>
+  </section>
+
+  <!-- ============ 板块 1.5：校园导航（三维 / 二维 / 全景） ============ -->
+  <section id="nav3d" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">校园导航 · 三维 / 二维 / 全景</h2>
+      <p class="reveal">怕迷路的话，先把导航工具备好：手机里用公众号的校园导航，电脑上可以先「云逛」一遍全景。</p>
+
+      <div class="grid-2">
+
+        <!-- 左卡：公众号 / 小程序导航 -->
+        <div class="glass-card reveal">
+          <h3>📱 小程序导航</h3>
+          <p>独立微信小程序的确切名称<strong>【待核实】</strong>；可以确认的是，学校线上导航系统的正式名称为<strong>「可视化位置服务平台 | 校园地图 | 位置分享」</strong>（map.zykj.edu.cn），专为在微信内打开设计。进入路径：</p>
+          <ol>
+            <li>微信关注公众号<strong>「中原科技学院」</strong>；</li>
+            <li>点开底部菜单中的<strong>校园服务类栏目</strong>；</li>
+            <li>选择<strong>校园地图 / VR 校园</strong>入口即可进入导航。</li>
+          </ol>
+          <img src="images/三维平面.png" alt="地图导航指引">
+          <p>已核实支持<strong>二维地图 + 路线导航</strong>（校外段调用高德地图）；三维、全景等更多模式以小程序内实际显示为准。</p>
+          <p><a class="btn btn-ghost" href="https://map.zykj.edu.cn/" target="_blank" rel="noopener">🗺️ 网页版校园地图（免登录直达）</a></p>
+        </div>
+
+        <!-- 右卡：网页版全景漫游（已验证入口） -->
+        <div class="glass-card reveal">
+          <h3>🌐 全景漫游</h3>
+          <p>官网「VR校园」按钮直链的<strong>蛙色 3DVR 官方全景</strong>（已验证可访问），约 90+ 个场景，从玉成门、图书馆（立行楼）到宿舍、餐厅都能提前「云逛」一遍，报到前先认认路。</p>
+          <img src="images/全景地图.jpeg" alt="VR全景漫游预览">
+          <p><a class="btn btn-primary" href="https://dfeca3lcz.wasee.com/wt/dfeca3lcz?def_sid=3795076" target="_blank" rel="noopener">🚶 打开 VR 校园漫游</a></p>
+        </div>
+
+      </div>
+
+      <p class="nav3d-note reveal">线上导航仅供提前熟悉校园，报到当天以现场指引和迎新志愿者为准。</p>
+    </div>
+  </section>
+
+  <!-- ============ 板块二：筛选条 + 地标卡片 ============ -->
+  <section class="section">
+    <div class="container">
+
+      <!-- 筛选条 -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="学习" type="button">学习</button>
+        <button class="filter-btn" data-filter="生活" type="button">生活</button>
+        <button class="filter-btn" data-filter="办事" type="button">办事</button>
+      </div>
+
+      <!-- 地标卡片网格 -->
+      <div class="grid-3">
+
+        <!-- 地标 1：图书馆（郑州校区）· 学习 -->
+        <article class="lm-card reveal" data-cat="学习">
+          <img src="images/图书馆（郑州校区）.jpeg" alt="郑州校区图书馆">
+          <div class="lm-body">
+            <h3>图书馆（郑州校区）<span class="tag">学习</span><span class="tag">郑州校区</span></h3>
+            <p>馆舍面积约 <strong>20000 平方米、共 4 层</strong>，设中文书库、新书推介区、电子阅览室、名师讲堂、小组讨论区等功能区，阅览座位 <strong>2065 个</strong>，每周开馆 7 天、周开放超 100 小时。</p>
+            <div class="tip">考试周座位紧张，可先在图书馆网站的空间预约系统预约座位再出门。</div>
+          </div>
+        </article>
+
+        <!-- 地标 2：图书馆过渡期分馆（许昌校区）· 学习 -->
+        <article class="lm-card reveal" data-cat="学习">
+          <img src="images/图书馆过渡期分馆（许昌校区）.jpeg" alt="许昌校区图书馆分馆">
+          <div class="lm-body">
+            <h3>图书馆过渡期分馆（许昌校区）<span class="tag">学习</span><span class="tag">许昌校区</span></h3>
+            <p>许昌校区已启用<strong>三个过渡期分馆</strong>：第一分馆在经管学部立行楼一、二层，第二分馆在立身楼一楼，第三分馆在公教学部知是楼三至五层，合计上架纸质图书 <strong>40 余万册</strong>、阅览座位 2000 余个。</p>
+            <div class="tip">先弄清自己学部离哪个分馆最近，借书还书都在校内、跨分馆前先查开放时间。</div>
+          </div>
+        </article>
+
+        <!-- 地标 3：教学楼群 · 学习 -->
+        <article class="lm-card reveal" data-cat="学习">
+          <img src="images/教学楼群（立身楼、立行楼、知是楼等）.jpeg" alt="教学楼">
+          <div class="lm-body">
+            <h3>教学楼群（立身楼、立行楼、知是楼等）<span class="tag">学习</span><span class="tag">许昌校区</span></h3>
+            <p>许昌校区教学楼以「立身」「立行」「知是」等命名（地图与图书馆公告可查证立身楼、立行楼、知是楼），学校介绍<strong>所有公共室内场所配备中央空调</strong>。</p>
+            <div class="tip">开学第一周按课表提前踩点教室，楼名相近容易走错。</div>
+          </div>
+        </article>
+
+        <!-- 地标 4：实验实训室 · 学习 -->
+        <article class="lm-card reveal" data-cat="学习">
+          <img src="images/实验实训室.jpeg" alt="实验实训室">
+          <div class="lm-body">
+            <h3>实验实训室<span class="tag">学习</span><span class="tag">两校区均有</span></h3>
+            <p>学校官网介绍全校建有 <strong>350 个标准化实验实训室</strong>，教学科研仪器设备总值超 2 亿元；具体楼宇分布未见官方公开信息。</p>
+            <div class="tip">上实验课前留出找教室的时间，并提前预习实验安全规范。</div>
+          </div>
+        </article>
+
+        <!-- 地标 5：学生宿舍区 · 生活 -->
+        <article class="lm-card reveal" data-cat="生活">
+          <img src="images/学生宿舍区.jpeg" alt="学生宿舍">
+          <div class="lm-body">
+            <h3>学生宿舍区<span class="tag">生活</span><span class="tag">许昌4人间 / 郑州6人间</span></h3>
+            <p>许昌校区宿舍均为 <strong>4 人间</strong>、郑州校区为 <strong>6 人间</strong>，上床下桌，配空调、独立卫浴、阳台，官方介绍有 24 小时热水，每栋宿舍楼设自助洗衣房，住宿费 <strong>1500 元/生·年</strong>。</p>
+            <div class="tip">学费住宿费划扣成功后尽早登录「智慧迎新」线上自选宿舍，先到先选。</div>
+          </div>
+        </article>
+
+        <!-- 地标 6：学生食堂 · 生活 -->
+        <article class="lm-card reveal" data-cat="生活">
+          <img src="images/学生食堂.jpeg" alt="学生食堂">
+          <div class="lm-body">
+            <h3>学生食堂<span class="tag">生活</span><span class="tag">两校区均有</span></h3>
+            <p>学生评价食堂<strong>干净卫生、物美价廉</strong>；许昌校区学生餐厅为多层建筑（有学生晒过餐厅三楼），紧邻校内超市，学校还定期举办美食文化节和「后厨开放日」。</p>
+            <div class="tip">开学首日中午人最多，错峰就餐，先办好校园卡或绑定支付再去打饭。</div>
+          </div>
+        </article>
+
+        <!-- 地标 7：二号体育场 · 生活 -->
+        <article class="lm-card reveal" data-cat="生活">
+          <img src="images/二号体育场（田径场）.png" alt="二号体育场">
+          <div class="lm-body">
+            <h3>二号体育场（田径场）<span class="tag">生活</span><span class="tag">许昌校区</span></h3>
+            <p>公共体育教育中心资料提到许昌校区的「2 号田径场」「二号体育场」，用于<strong>全校体育教学、训练和竞赛</strong>；校内常年举办排球赛、操舞比赛等活动。</p>
+            <div class="tip">晨跑晚跑人多时注意统一逆时针方向，体测前提前几周练起来。</div>
+          </div>
+        </article>
+
+        <!-- 地标 8：校内超市 · 生活 -->
+        <article class="lm-card reveal" data-cat="生活">
+          <img src="images/校内超市.jpeg" alt="校内超市">
+          <div class="lm-body">
+            <h3>校内超市<span class="tag">生活</span><span class="tag">许昌校区</span></h3>
+            <p>学生餐厅旁设有超市；校园周边另有<strong>笑笑超市、洁·爱家生活超市、咱家超市</strong>等多家便民商店。</p>
+            <div class="tip">大件生活用品可以到校后再买或网购，不必全从家里背来。</div>
+          </div>
+        </article>
+
+        <!-- 地标 9：快递服务点 · 生活 -->
+        <article class="lm-card reveal" data-cat="生活">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="快递服务点">
+          <div class="lm-body">
+            <h3>快递服务点<span class="tag">生活</span><span class="tag">位置【待核实】</span></h3>
+            <p>校内快递点的具体位置与承运品牌未查到官方公开信息<strong>【待核实】</strong>，入学后可咨询宿管、辅导员或学长学姐。</p>
+            <div class="tip">开学前把行李寄到学校时，先向学校确认收件地址写法和到校后的取件方式。</div>
+          </div>
+        </article>
+
+        <!-- 地标 10：校医务室 · 生活 -->
+        <article class="lm-card reveal" data-cat="生活">
+          <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=800&q=80" alt="校医务室">
+          <div class="lm-body">
+            <h3>校医务室<span class="tag">生活</span><span class="tag">位置【待核实】</span></h3>
+            <p>校医院/医务室的官方信息未查到<strong>【待核实】</strong>；可以确认的是学校统一组织新生参加<strong>大学生医保</strong>（按自然年度生效），后勤处会开展传染病预防讲座。</p>
+            <div class="tip">报到时记得办理大学生医保，常用药可自备一小盒。</div>
+          </div>
+        </article>
+
+        <!-- 地标 11：许昌校区校门 · 办事 -->
+        <article class="lm-card reveal" data-cat="办事">
+          <img src="images/许昌校区校门（南门、东门）.jpeg" alt="许昌校区校门">
+          <div class="lm-body">
+            <h3>许昌校区校门（南门、东门）<span class="tag">办事</span><span class="tag">许昌校区</span></h3>
+            <p>许昌校区位于<strong>许昌市永昌东路 266 号</strong>，设有南门、东门，临近永昌东路与魏武大道交叉口；迎新时校内设报到点，历年按<strong>理工（蓝）、经管（橙）、人文（红）、教艺体（绿）</strong>四个学部颜色标识分流。</p>
+            <div class="tip">出发前看清录取通知书上的校区和学部，跟着自己学部的颜色标识走最快。</div>
+          </div>
+        </article>
+
+        <!-- 地标 12：郑州校区校门 · 办事 -->
+        <article class="lm-card reveal" data-cat="办事">
+          <img src="images/郑州校区校门（报到点）.jpg" alt="郑州校区校门">
+          <div class="lm-body">
+            <h3>郑州校区校门（报到点）<span class="tag">办事</span><span class="tag">郑州校区</span></h3>
+            <p>郑州校区位于<strong>郑州市郑东新区郑开大道 50 号</strong>，报到流程含身份核验、信息采集、发放校园卡，迎新点位分布在校园各处并有志愿者引导。</p>
+            <div class="tip">两校区分处郑州、许昌两市，务必按通知书指定校区报到，别买错车票。</div>
+          </div>
+        </article>
+
+        <!-- 地标 13：一站式网上办事大厅 · 办事 -->
+        <article class="lm-card reveal" data-cat="办事">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="网上办事大厅">
+          <div class="lm-body">
+            <h3>一站式网上办事大厅<span class="tag">办事</span><span class="tag">线上（全校）</span></h3>
+            <p>由信息化建设与管理中心建设的线上办事大厅，用<strong>微信或企业微信登录</strong>，可办理后勤报修、电子设备报修、考试报名、车牌录入、梯控授权、密码修改等事项。</p>
+            <div class="tip">入学后第一时间加入学校企业微信并完成授权，宿舍报修不用跑腿。</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 板块三：底部温馨提示 ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="glass-card reveal">
+        <h2 class="section-title">温馨提示</h2>
+        <p>报到当天校园里人多路杂，<strong>跟着迎新志愿者的指引走就不会错</strong>。本页地标位置整理自公开资料，具体以现场指示牌和学校官方通知为准。遇到问题别硬找，先打个电话问问～找不到楼？打开<a href="#nav3d">校园导航小程序</a>或<a href="#" data-open-assistant>问 AI 学长</a>。</p>
+        <p><a class="btn btn-ghost" href="guide.html">📞 去「新生导航」查常用电话</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer-brand">中原科技学院·新生入学指南</p>
+    <p>由在校学长制作 · 2026</p>
+    <p class="footer-disclaimer">免责声明：本站为学生自制非官方网站，所有信息仅供参考，请以学校官方通知为准。</p>
+    <p class="footer-icp">备案号占位：豫ICP备XXXXXXXX号-X</p>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+<!-- AI 学长助手 -->
+<script src="assets/js/assistant.js" defer></script>
+</body>
+</html>

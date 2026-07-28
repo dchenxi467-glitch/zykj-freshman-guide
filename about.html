@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="认识中原科技学院：学校简介、许昌与郑州校区地址、数字亮点、校园生活图鉴与新生FAQ，学长带你提前了解即将生活四年的地方。">
+  <title>认识中原科技 · 中原科技学院新生入学指南</title>
+  <!-- 全站共享样式表 -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- AI 学长助手样式（悬浮球+聊天面板） -->
+  <link rel="stylesheet" href="assets/css/assistant.css">
+  <style>
+    .hero-sm { padding: 4rem 0 2.5rem; }
+    .intro-card p + p { margin-top: 0.9rem; }
+    .campus-card { display: flex; flex-direction: column; gap: 0.65rem; }
+    .campus-tel { font-size: 0.88rem; color: var(--text-faint); }
+    .stat-note { display: block; margin-top: 0.5rem; font-size: 0.78rem; color: var(--text-faint); line-height: 1.55; }
+    .mt-lg { margin-top: 1.5rem; }
+
+    /* 生活图鉴本地图片增强样式 */
+    .lm-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease;
+      display: block;
+    }
+    .lm-card img:hover { transform: scale(1.02); }
+
+    .qr-ph-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      margin: 1rem auto 0;
+      display: block;
+      border: 1px solid var(--card-border);
+    }
+    .faq-more-card { margin-top: 1.5rem; text-align: center; }
+    .faq-more-card p { margin-bottom: 0.9rem; color: var(--text-dim); }
+  </style>
+</head>
+<body data-page="about">
+
+<!-- 顶部导航栏 -->
+<header class="nav-glass">
+  <div class="nav-inner container">
+    <a class="nav-brand" href="index.html">
+      <span class="nav-logo">🎓</span>
+      <span>中原科技学院<em>·新生入学指南</em></span>
+    </a>
+    <nav id="navMenu" class="nav-links" aria-label="站点导航">
+      <a href="index.html" data-page="home">一分钟指南</a>
+      <a href="about.html" data-page="about">认识中原科技</a>
+      <a href="landmarks.html" data-page="landmarks">校园地标</a>
+      <a href="guide.html" data-page="guide">新生导航</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" type="button" aria-label="切换主题" title="切换主题">🌙</button>
+      <button id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ 板块一：小型页头 ============ -->
+  <section class="hero hero-sm">
+    <div class="container">
+      <span class="hero-badge">🏫 校情速览 · 学长带你逛</span>
+      <h1>认识<span class="gradient-text">即将生活四年</span>的地方</h1>
+      <p>拿到通知书先别急着收拾行李，花五分钟看看这所学校的底细——学长都替你打听好了。</p>
+    </div>
+  </section>
+
+  <!-- ============ 板块二：学校简介 + 两校区卡片 ============ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">学校简介</h2>
+
+      <div class="glass-card intro-card reveal">
+        <p>中原科技学院是经教育部批准设立的<strong>全日制民办普通本科高校</strong>，坐落于河南省。学校前身是 <strong>2003 年</strong>设立的河南师范大学新联学院（独立学院）；<strong>2021 年 2 月</strong>经教育部批准转设为独立设置的普通本科高校，更名为中原科技学院，同时撤销河南师范大学新联学院建制。学校坚持<strong>“应用型、地方性、开放式”</strong>办学定位，曾获“河南省优秀民办学校”“河南省诚信文明办学单位”等称号。</p>
+        <p>学科专业涵盖<strong>理、工、文、法、经济、教育、管理、艺术等 8 个学科门类</strong>，设有 <strong>4 个学部、12 个专业学院</strong>，开设本科专业 60 个、专科专业 29 个，面向全国 10 个省份招生，全日制在校生约 <strong>36800 人</strong>。</p>
+        <p>学校现有<strong>郑州、许昌两个校区</strong>，总占地面积 <strong>3504 亩</strong>。许昌校区 2022 年 8 月正式启用，实行<strong>“学部+书院”育人管理模式</strong>，是目前的办学主校区。教学科研仪器设备总值超 <strong>2 亿元</strong>，馆藏纸质、电子图书 <strong>387 万册</strong>，建有标准化实验实训室 350 个、校外实践基地 280 余家、省市级科研平台 32 个。</p>
+      </div>
+
+      <div class="grid-2 mt-lg">
+        <div class="glass-card campus-card reveal">
+          <h3>🏫 许昌校区（主校区）</h3>
+          <p><strong>📍 河南省许昌市永昌东路266号</strong></p>
+          <p>2022 年 8 月启用的主校区，占地约 <strong>3000 亩</strong>，实行“学部+书院”模式，设理工、经管、文学、教育艺体、国际教育和继续教育等学部。<strong>2026 级专升本新生明确在许昌校区报到</strong>（官方入学须知）；近年本专科新生也主要在许昌校区报到，但 2026 级本专科报到校区<strong>以录取通知书为准</strong>【待核实】。</p>
+          <p class="campus-tel">☎ 咨询电话：0374-5559888</p>
+          <div class="tip">地址可长按复制，粘贴到高德/百度地图 App 一键导航。</div>
+        </div>
+        <div class="glass-card campus-card reveal">
+          <h3>🏙️ 郑州校区</h3>
+          <p><strong>📍 河南省郑州市郑东新区郑开大道50号</strong></p>
+          <p>原河南师范大学新联学院郑州校区（老校区）。目前入驻的具体学院/年级<strong>官方未明确公布</strong>【待核实】。</p>
+          <p class="campus-tel">☎ 咨询电话：0371-85302888</p>
+          <div class="tip">地址可长按复制，粘贴到高德/百度地图 App 一键导航。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 板块三：数字亮点 ============ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">用数字认识她</h2>
+      <div class="bento-grid">
+        <div class="stat-card bento-2x reveal">
+          <span class="stat-num" data-target="2003">0</span>
+          <span class="stat-label">建校年份</span>
+          <span class="stat-note">前身河南师范大学新联学院设立；2021年2月转设更名为中原科技学院</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-num" data-target="36800" data-suffix="+">0</span>
+          <span class="stat-label">全日制在校生</span>
+          <span class="stat-note">官网学校简介数据</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-num" data-target="60">0</span>
+          <span class="stat-label">本科专业</span>
+          <span class="stat-note">另有专科专业29个，覆盖8大学科门类</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-num" data-target="12">0</span>
+          <span class="stat-label">专业学院</span>
+          <span class="stat-note">设4个学部、12个专业学院</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-num" data-target="3504" data-suffix="亩">0</span>
+          <span class="stat-label">占地面积</span>
+          <span class="stat-note">郑州、许昌两校区合计，许昌校区约3000亩</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-num" data-target="387" data-suffix="万册">0</span>
+          <span class="stat-label">馆藏图书</span>
+          <span class="stat-note">纸质与电子图书合计</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 板块四：校园生活图鉴 ============ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">校园生活抢先看</h2>
+      <div class="grid-2">
+
+        <!-- 食堂餐饮 -->
+        <article class="lm-card reveal">
+          <img src="images/广场.jpeg" alt="中原科技学院学生食堂" loading="lazy">
+          <div class="lm-body">
+            <h3>🍜 食堂餐饮</h3>
+            <p>学校食堂以<strong>干净卫生、价格实惠</strong>著称，学生评价菜品可口、物美价廉。许昌校区学生餐厅为多层建筑，紧邻超市，就餐购物方便。后勤处定期举办美食文化节和“后厨开放日”，2026 年已举办第三届美食文化节，欢迎学生监督后厨。</p>
+          </div>
+        </article>
+
+        <!-- 宿舍条件 -->
+        <article class="lm-card reveal">
+          <img src="images/宿舍.jpg" alt="中原科技学院学生宿舍" loading="lazy">
+          <div class="lm-body">
+            <h3>🛏️ 宿舍条件</h3>
+            <p>许昌校区宿舍为 <strong>4 人间</strong>、郑州校区为 6 人间，均为<strong>上床下桌</strong>，配分体空调、独立卫浴、阳台和书桌书柜，官方介绍有 24 小时热水，每栋楼设自助洗衣房，住宿费 <strong>1500 元/生·年</strong>。有学生反映晚间不断电、门禁约 23 点，整体性价比较高。</p>
+          </div>
+        </article>
+
+        <!-- 图书馆资源 -->
+        <article class="lm-card reveal">
+          <img src="images/图书馆.jpg" alt="中原科技学院图书馆" loading="lazy">
+          <div class="lm-body">
+            <h3>📚 图书馆资源</h3>
+            <p>全校文献总量 <strong>387 万册</strong>，其中纸质图书 178.7 万册、电子图书 155 万册，另有数据库 20 个。图书馆每周开馆 7 天、周开放超 100 小时，网络服务 24 小时不间断，支持<strong>线上空间预约</strong>；许昌校区三个过渡期分馆已上架图书 40 余万册、座位 2000 余个。</p>
+          </div>
+        </article>
+
+        <!-- 社团与校园活动 -->
+        <article class="lm-card reveal">
+          <img src="images/活动.jpg" alt="中原科技学院社团活动与教学楼" loading="lazy">
+          <div class="lm-body">
+            <h3>🎭 社团与校园活动</h3>
+            <p>校团委持续打造<strong>社团文化节、社会实践</strong>等品牌项目，常年举办大学生合唱比赛、迎新篮球赛、排球赛、操舞比赛等文体活动，组织西部计划、“河小青”等志愿服务；2026 年有 <strong>4 项作品晋级“挑战杯”河南省大学生创业计划竞赛终审决赛</strong>。</p>
+          </div>
+        </article>
+
+        <!-- 体育运动 -->
+        <article class="lm-card reveal">
+          <img src="images/操场.jpeg" alt="中原科技学院二号体育场" loading="lazy">
+          <div class="lm-body">
+            <h3>🏃 体育运动</h3>
+            <p>许昌校区建有<strong>二号田径场</strong>等运动场地，公共体育教育中心负责全校体育教学与训练。校田径队出征省运会学生组比赛，跆拳道代表队在省级比赛中获奖，校内还举办首届排球比赛、第三届操舞比赛及全国校园排舞展示大赛等赛事，<strong>运动氛围较浓</strong>。</p>
+          </div>
+        </article>
+
+        <!-- 数字校园服务 -->
+        <article class="lm-card reveal">
+          <img src="images/校徽.jpg" alt="中原科技学院数字校园" loading="lazy">
+          <div class="lm-body">
+            <h3>📱 数字校园服务</h3>
+            <p>学校建有<strong>线上一站式服务大厅</strong>，用微信或企业微信登录即可办理后勤报修、考试报名、车牌录入等事项。新生通过官方微信公众号的<strong>“智慧迎新”系统</strong>线上缴费、自选宿舍，报到前即可完成大部分手续，信息化服务覆盖入学全流程。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 板块五：新生 FAQ 手风琴 ============ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">新生高频问答</h2>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">宿舍床多大？被褥要自己带吗？</button>
+        <div class="faq-a"><p>床铺是长 2 米、宽 0.9 米的标准上床下桌。被褥可以从家带，也可以到校后在校内购买，行李多的话开学前一周内直接邮寄到学校更省事。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">可以带电脑吗？</button>
+        <div class="faq-a"><p>可以带，学习查资料都用得上，大一课程不急的话晚点买也行。注意学校禁止的是电动车和大功率电器，电脑不受影响，保管好贵重物品就好。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">宿舍条件怎么样？几人间？</button>
+        <div class="faq-a"><p>许昌校区是 4 人间上床下桌，有空调、独立阳台、卫生间和浴室，24 小时热水，楼里还有洗衣房，住宿费 1500 元/年（参考 2025 级），条件在民办里算舒服的。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">宿舍电费怎么算？网络怎么办？</button>
+        <div class="faq-a"><p>宿舍可以用网，办校园网或运营商套餐开学时会有集中办理点。电费网费的具体标准学长这边没查到官方文件，以学校和宿管的通知为准哈。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">校园卡怎么办理？</button>
+        <div class="faq-a"><p>不用提前操心，报到流程里就会发校园卡，食堂吃饭、门禁都靠它。充值方式到校后按学校指引操作就行，具体以现场通知为准。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">不喜欢录取的专业，能转专业吗？</button>
+        <div class="faq-a"><p>有转专业渠道，一般是入学后按教务处规定时间申请、经考核审批。全日制的具体条件和比例学长没查到最新官方文件，开学后问辅导员，以学校教务处通知为准。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">报到当天有事赶不上怎么办？</button>
+        <div class="faq-a"><p>别硬扛，提前打报到请假电话 0374-5559007 向学校请假，一般不能超过两周；逾期不请假可能被视为放弃入学资格，这个千万上心。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">我会在哪个校区上课？</button>
+        <div class="faq-a"><p>学校有许昌、郑州两个校区，近年普通本专科新生基本都在许昌校区（永昌东路266号）报到就读，以你录取通知书上标注的校区为准。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">到许昌怎么去学校？有人接吗？</button>
+        <div class="faq-a"><p>报到那两天许昌高铁东站有迎新点和免费大巴。自己走的话坐 Z1 路直达中原科技学院站，或 71/72 路到市职教园区站。凭通知书买火车票还能享一次半价。</p></div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">学费一时凑不齐怎么办？</button>
+        <div class="faq-a"><p>别慌，先在生源地办助学贷款（每学年最高 2 万），报到时走绿色通道就能先入学后缴费。入校后还有国家奖助学金和勤工助学岗位，困难认定找辅导员申请。</p></div>
+      </div>
+
+      <div class="glass-card faq-more-card reveal">
+        <p>没找到想问的？点右下角随时问 AI 学长，绩点、综测、选课这些他都门儿清。</p>
+        <a href="#" data-open-assistant class="btn btn-ghost">✨ 打开 AI 学长</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ 板块六：官方公众号提示 ============ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">别忘了关注官方公众号</h2>
+      <div class="grid-2">
+        <div class="glass-card reveal">
+          <h3>📢 中原科技学院招生办 <span class="badge">已核实</span></h3>
+          <p>招生官方公众号（微信号 <strong>gh_2ecdc3841c44</strong>）。录取查询、入学须知、“智慧迎新”入口都从这里发，<strong>报到前务必关注</strong>。</p>
+          <img src="images/招生办.png" alt="招生办二维码与信息" class="qr-ph-img" loading="lazy">
+        </div>
+        <div class="glass-card reveal">
+          <h3>🎓 校级官微 <span class="badge">待核实</span></h3>
+          <p>校级官微名称疑为<strong>“中原科技学院”</strong>，官网仅展示二维码【待核实】。校园新闻、活动通知一般由校级官微发布，入学后可在校内海报上扫码确认。</p>
+          <img src="images/中原科技学院.png" alt="校级官微信息" class="qr-ph-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer-brand">中原科技学院·新生入学指南</p>
+    <p>由在校学长制作 · 2026</p>
+    <p class="footer-disclaimer">免责声明：本站为学生自制非官方网站，所有信息仅供参考，请以学校官方通知为准。</p>
+    <p class="footer-icp">备案号占位：豫ICP备XXXXXXXX号-X</p>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/assistant.js" defer></script>
+
+</body>
+</html>
