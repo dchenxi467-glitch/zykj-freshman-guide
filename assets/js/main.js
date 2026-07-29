@@ -6,7 +6,7 @@
 
 /* 报到日期（ISO 格式，含东八区时区）。
    注意：报到日期以录取通知书为准，如有变动只需修改这一行。 */
-const REPORT_DATE = "2026-09-12T08:00:00+08:00";
+const REPORT_DATE = "2026-09-05T00:08:00+08:00";
 
 /* localStorage 键名统一收口，避免拼写不一致 */
 const THEME_KEY = "zykj-theme";        // 主题记忆
